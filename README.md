@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.png" alt="Martín Andrés Beleño Díaz - Cloud Engineer en formación" width="100%">
+<img src="header.png" alt="Martín Andrés Beleño Díaz - Cloud Engineer en formación" width="100%">
 
 <a href="https://github.com/martinbcloud">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=2FD0F5&center=true&vCenter=true&width=720&height=40&lines=Ingeniero+de+Sistemas+%E2%9C%A8;Cloud+Engineer+en+formaci%C3%B3n+%E2%98%81%EF%B8%8F;AWS+%C2%B7+Linux+%C2%B7+Docker+%C2%B7+Terraform;M%C3%A1s+de+8+a%C3%B1os+en+ecommerce+y+desarrollo+web" alt="Texto animado con mi perfil profesional" />
